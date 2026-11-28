@@ -6,7 +6,7 @@
   "rain": "rain >= 0.01 in between 07:00 and 07:00 next day",
   "unit": "F"
  },
- "forecastDays": 46,
+ "forecastDays": 47,
  "observedDays": 47,
  "recent": [
   {
@@ -412,5 +412,5 @@
    ]
   }
  },
- "updated": "2026-11-27T21:13:00+00:00"
+ "updated": "2026-11-28T19:58:45+00:00"
 }
