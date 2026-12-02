@@ -1,0 +1,119 @@
+{
+ "google": {
+  "2026-12-01": {
+   "hi": 51.8,
+   "lo": 29.8,
+   "popDay": 10,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2026-12-02": {
+   "hi": 56.1,
+   "lo": 29.9,
+   "popDay": 0,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2026-12-03": {
+   "hi": 62.6,
+   "lo": 32.8,
+   "popDay": 10,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Cloudy"
+  },
+  "2026-12-04": {
+   "hi": 63.9,
+   "lo": 40.3,
+   "popDay": 20,
+   "popNight": 75,
+   "qpfIn": 0.5583,
+   "text": "Cloudy"
+  },
+  "2026-12-05": {
+   "hi": 73.3,
+   "lo": 52.6,
+   "popDay": 10,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Cloudy"
+  },
+  "2026-12-06": {
+   "hi": 63.2,
+   "lo": 52.1,
+   "popDay": 75,
+   "popNight": 75,
+   "qpfIn": 1.4862000000000002,
+   "text": "Rain"
+  },
+  "2026-12-07": {
+   "hi": 69.2,
+   "lo": 37.1,
+   "popDay": 60,
+   "popNight": 0,
+   "qpfIn": 0.048,
+   "text": "Partly sunny"
+  }
+ },
+ "issued": "2026-12-02T10:47:39+00:00",
+ "issuedLocalDate": "2026-12-02",
+ "lat": 37.513,
+ "lon": -77.566,
+ "nws": {
+  "2026-12-02": {
+   "hi": 56,
+   "lo": 33,
+   "popDay": 0,
+   "popNight": 0,
+   "text": "Sunny"
+  },
+  "2026-12-03": {
+   "hi": 62,
+   "lo": 43,
+   "popDay": 0,
+   "popNight": 0,
+   "text": "Partly Sunny"
+  },
+  "2026-12-04": {
+   "hi": 66,
+   "lo": 57,
+   "popDay": 62,
+   "popNight": 82,
+   "text": "Mostly Cloudy then Rain Showers Likely"
+  },
+  "2026-12-05": {
+   "hi": 73,
+   "lo": 47,
+   "popDay": 30,
+   "popNight": 0,
+   "text": "Chance Rain Showers then Mostly Sunny"
+  },
+  "2026-12-06": {
+   "hi": 64,
+   "lo": 52,
+   "popDay": 8,
+   "popNight": 96,
+   "text": "Partly Sunny"
+  },
+  "2026-12-07": {
+   "hi": 70,
+   "lo": 42,
+   "popDay": 96,
+   "popNight": 33,
+   "text": "Rain Showers"
+  },
+  "2026-12-08": {
+   "hi": 56,
+   "lo": null,
+   "popDay": 3,
+   "popNight": null,
+   "text": "Sunny"
+  }
+ },
+ "nwsMeta": {
+  "grid": "AKQ/41,75",
+  "updated": "2026-12-02T06:57:22+00:00"
+ }
+}
