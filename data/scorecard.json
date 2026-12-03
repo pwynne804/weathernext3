@@ -6,8 +6,8 @@
   "rain": "rain >= 0.01 in between 07:00 and 07:00 next day",
   "unit": "F"
  },
- "forecastDays": 50,
- "observedDays": 51,
+ "forecastDays": 51,
+ "observedDays": 52,
  "recent": [
   {
    "date": "2026-11-17",
@@ -266,13 +266,13 @@
   "google": {
    "byLead": [
     {
-     "biasHigh": -1.46,
-     "biasLow": -3.43,
-     "brier": 0.081,
+     "biasHigh": -1.51,
+     "biasLow": -3.51,
+     "brier": 0.079,
      "lead": 0,
-     "maeHigh": 1.79,
-     "maeLow": 3.74,
-     "n": 48,
+     "maeHigh": 1.84,
+     "maeLow": 3.8,
+     "n": 49,
      "rainHit": 0.9
     },
     {
@@ -286,53 +286,53 @@
      "rainHit": 0.88
     },
     {
-     "biasHigh": -2.52,
-     "biasLow": -3.77,
-     "brier": 0.081,
+     "biasHigh": -2.54,
+     "biasLow": -3.84,
+     "brier": 0.079,
      "lead": 2,
-     "maeHigh": 2.91,
-     "maeLow": 4.17,
-     "n": 47,
-     "rainHit": 0.89
+     "maeHigh": 2.92,
+     "maeLow": 4.22,
+     "n": 48,
+     "rainHit": 0.9
     },
     {
-     "biasHigh": -2.69,
-     "biasLow": -3.76,
-     "brier": 0.098,
+     "biasHigh": -2.71,
+     "biasLow": -3.84,
+     "brier": 0.096,
      "lead": 3,
-     "maeHigh": 2.98,
-     "maeLow": 4.55,
-     "n": 46,
+     "maeHigh": 2.99,
+     "maeLow": 4.61,
+     "n": 47,
      "rainHit": 0.87
     },
     {
-     "biasHigh": -3.07,
-     "biasLow": -4.13,
-     "brier": 0.053,
+     "biasHigh": -3.1,
+     "biasLow": -4.21,
+     "brier": 0.052,
      "lead": 4,
-     "maeHigh": 3.68,
-     "maeLow": 5.11,
+     "maeHigh": 3.71,
+     "maeLow": 5.17,
+     "n": 46,
+     "rainHit": 0.93
+    },
+    {
+     "biasHigh": -3.59,
+     "biasLow": -3.66,
+     "brier": 0.052,
+     "lead": 5,
+     "maeHigh": 4.2,
+     "maeLow": 4.81,
      "n": 45,
      "rainHit": 0.93
     },
     {
-     "biasHigh": -3.57,
-     "biasLow": -3.57,
-     "brier": 0.053,
-     "lead": 5,
-     "maeHigh": 4.19,
-     "maeLow": 4.75,
-     "n": 44,
-     "rainHit": 0.93
-    },
-    {
-     "biasHigh": -3.79,
-     "biasLow": -3.13,
-     "brier": 0.062,
+     "biasHigh": -3.82,
+     "biasLow": -3.19,
+     "brier": 0.06,
      "lead": 6,
-     "maeHigh": 4.23,
-     "maeLow": 4.8,
-     "n": 43,
+     "maeHigh": 4.26,
+     "maeLow": 4.83,
+     "n": 44,
      "rainHit": 0.93
     }
    ]
@@ -340,13 +340,13 @@
   "nws": {
    "byLead": [
     {
-     "biasHigh": -1.04,
-     "biasLow": -1.93,
-     "brier": 0.092,
+     "biasHigh": -1.11,
+     "biasLow": -1.97,
+     "brier": 0.09,
      "lead": 0,
-     "maeHigh": 2.02,
-     "maeLow": 2.27,
-     "n": 46,
+     "maeHigh": 2.07,
+     "maeLow": 2.3,
+     "n": 47,
      "rainHit": 0.89
     },
     {
@@ -360,57 +360,57 @@
      "rainHit": 0.9
     },
     {
-     "biasHigh": -1.32,
-     "biasLow": -1.49,
-     "brier": 0.119,
+     "biasHigh": -1.34,
+     "biasLow": -1.46,
+     "brier": 0.116,
      "lead": 2,
-     "maeHigh": 2.78,
-     "maeLow": 2.1,
+     "maeHigh": 2.77,
+     "maeLow": 2.06,
+     "n": 48,
+     "rainHit": 0.88
+    },
+    {
+     "biasHigh": -1.76,
+     "biasLow": -1.0,
+     "brier": 0.096,
+     "lead": 3,
+     "maeHigh": 2.92,
+     "maeLow": 2.6,
      "n": 47,
      "rainHit": 0.87
     },
     {
-     "biasHigh": -1.7,
-     "biasLow": -1.0,
-     "brier": 0.099,
-     "lead": 3,
-     "maeHigh": 2.89,
-     "maeLow": 2.64,
-     "n": 46,
-     "rainHit": 0.87
-    },
-    {
-     "biasHigh": -2.15,
-     "biasLow": -0.85,
-     "brier": 0.12,
+     "biasHigh": -2.18,
+     "biasLow": -0.88,
+     "brier": 0.118,
      "lead": 4,
      "maeHigh": 3.54,
-     "maeLow": 3.27,
-     "n": 45,
-     "rainHit": 0.82
+     "maeLow": 3.24,
+     "n": 46,
+     "rainHit": 0.83
     },
     {
      "biasHigh": -2.31,
-     "biasLow": -0.47,
-     "brier": 0.091,
+     "biasLow": -0.44,
+     "brier": 0.089,
      "lead": 5,
-     "maeHigh": 3.87,
-     "maeLow": 3.95,
-     "n": 44,
+     "maeHigh": 3.84,
+     "maeLow": 3.89,
+     "n": 45,
      "rainHit": 0.84
     },
     {
-     "biasHigh": -2.31,
-     "biasLow": -0.6,
-     "brier": 0.102,
+     "biasHigh": -2.29,
+     "biasLow": -0.56,
+     "brier": 0.1,
      "lead": 6,
-     "maeHigh": 3.91,
-     "maeLow": 4.74,
-     "n": 43,
+     "maeHigh": 3.85,
+     "maeLow": 4.65,
+     "n": 44,
      "rainHit": 0.86
     }
    ]
   }
  },
- "updated": "2026-12-02T10:47:47+00:00"
+ "updated": "2026-12-03T15:02:09+00:00"
 }
