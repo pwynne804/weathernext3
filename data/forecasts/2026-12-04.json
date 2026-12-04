@@ -1,0 +1,119 @@
+{
+ "google": {
+  "2026-12-04": {
+   "hi": 65.4,
+   "lo": 38.3,
+   "popDay": 34,
+   "popNight": 45,
+   "qpfIn": 0.1407,
+   "text": "Cloudy"
+  },
+  "2026-12-05": {
+   "hi": 73.4,
+   "lo": 54.9,
+   "popDay": 45,
+   "popNight": 10,
+   "qpfIn": 0.0291,
+   "text": "Partly sunny"
+  },
+  "2026-12-06": {
+   "hi": 65.3,
+   "lo": 54.7,
+   "popDay": 40,
+   "popNight": 75,
+   "qpfIn": 1.0976,
+   "text": "Rain"
+  },
+  "2026-12-07": {
+   "hi": 70.7,
+   "lo": 36.7,
+   "popDay": 10,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Partly sunny"
+  },
+  "2026-12-08": {
+   "hi": 51.9,
+   "lo": 33.4,
+   "popDay": 0,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Mostly sunny"
+  },
+  "2026-12-09": {
+   "hi": 54.6,
+   "lo": 33.4,
+   "popDay": 0,
+   "popNight": 20,
+   "qpfIn": 0.0374,
+   "text": "Partly sunny"
+  },
+  "2026-12-10": {
+   "hi": 52.8,
+   "lo": 37.6,
+   "popDay": 55,
+   "popNight": 55,
+   "qpfIn": 0.24009999999999998,
+   "text": "Light rain"
+  }
+ },
+ "issued": "2026-12-04T20:46:04+00:00",
+ "issuedLocalDate": "2026-12-04",
+ "lat": 37.513,
+ "lon": -77.566,
+ "nws": {
+  "2026-12-04": {
+   "hi": 66,
+   "lo": 57,
+   "popDay": 48,
+   "popNight": 77,
+   "text": "Chance Rain Showers"
+  },
+  "2026-12-05": {
+   "hi": 75,
+   "lo": 52,
+   "popDay": 77,
+   "popNight": 1,
+   "text": "Showers And Thunderstorms then Mostly Sunny"
+  },
+  "2026-12-06": {
+   "hi": 61,
+   "lo": 58,
+   "popDay": 6,
+   "popNight": 100,
+   "text": "Mostly Cloudy"
+  },
+  "2026-12-07": {
+   "hi": 75,
+   "lo": 36,
+   "popDay": 100,
+   "popNight": 7,
+   "text": "Rain Showers"
+  },
+  "2026-12-08": {
+   "hi": 53,
+   "lo": 34,
+   "popDay": 0,
+   "popNight": 0,
+   "text": "Sunny"
+  },
+  "2026-12-09": {
+   "hi": 56,
+   "lo": 38,
+   "popDay": 15,
+   "popNight": 38,
+   "text": "Mostly Sunny then Slight Chance Rain Showers"
+  },
+  "2026-12-10": {
+   "hi": 56,
+   "lo": 38,
+   "popDay": 44,
+   "popNight": 38,
+   "text": "Chance Rain Showers"
+  }
+ },
+ "nwsMeta": {
+  "grid": "AKQ/41,75",
+  "updated": "2026-12-04T19:44:32+00:00"
+ }
+}
