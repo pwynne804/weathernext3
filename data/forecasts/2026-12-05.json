@@ -1,0 +1,119 @@
+{
+ "google": {
+  "2026-12-05": {
+   "hi": 74.4,
+   "lo": 54.6,
+   "popDay": 10,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2026-12-06": {
+   "hi": 66.1,
+   "lo": 54.4,
+   "popDay": 35,
+   "popNight": 85,
+   "qpfIn": 1.0665,
+   "text": "Rain"
+  },
+  "2026-12-07": {
+   "hi": 70.2,
+   "lo": 35,
+   "popDay": 20,
+   "popNight": 0,
+   "qpfIn": 0.0055,
+   "text": "Mostly cloudy"
+  },
+  "2026-12-08": {
+   "hi": 51.3,
+   "lo": 31.9,
+   "popDay": 0,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2026-12-09": {
+   "hi": 53.9,
+   "lo": 31.6,
+   "popDay": 10,
+   "popNight": 45,
+   "qpfIn": 0.089,
+   "text": "Cloudy"
+  },
+  "2026-12-10": {
+   "hi": 48.8,
+   "lo": 38.5,
+   "popDay": 20,
+   "popNight": 15,
+   "qpfIn": 0.0417,
+   "text": "Light rain"
+  },
+  "2026-12-11": {
+   "hi": 52,
+   "lo": 32.1,
+   "popDay": 0,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Mostly sunny"
+  }
+ },
+ "issued": "2026-12-05T20:26:05+00:00",
+ "issuedLocalDate": "2026-12-05",
+ "lat": 37.513,
+ "lon": -77.566,
+ "nws": {
+  "2026-12-05": {
+   "hi": 75,
+   "lo": 52,
+   "popDay": 2,
+   "popNight": 2,
+   "text": "Mostly Sunny"
+  },
+  "2026-12-06": {
+   "hi": 65,
+   "lo": 60,
+   "popDay": 11,
+   "popNight": 98,
+   "text": "Mostly Cloudy"
+  },
+  "2026-12-07": {
+   "hi": 73,
+   "lo": 35,
+   "popDay": 79,
+   "popNight": 7,
+   "text": "Rain Showers"
+  },
+  "2026-12-08": {
+   "hi": 51,
+   "lo": 33,
+   "popDay": 1,
+   "popNight": 1,
+   "text": "Sunny"
+  },
+  "2026-12-09": {
+   "hi": 56,
+   "lo": 37,
+   "popDay": 3,
+   "popNight": 26,
+   "text": "Mostly Sunny"
+  },
+  "2026-12-10": {
+   "hi": 55,
+   "lo": 37,
+   "popDay": 35,
+   "popNight": 30,
+   "text": "Chance Rain Showers"
+  },
+  "2026-12-11": {
+   "hi": 55,
+   "lo": 33,
+   "popDay": 19,
+   "popNight": 11,
+   "text": "Slight Chance Rain Showers"
+  }
+ },
+ "nwsMeta": {
+  "grid": "AKQ/41,75",
+  "updated": "2026-12-05T18:35:56+00:00"
+ }
+}
