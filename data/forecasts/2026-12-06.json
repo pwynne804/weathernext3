@@ -1,0 +1,119 @@
+{
+ "google": {
+  "2026-12-06": {
+   "hi": 68,
+   "lo": 54,
+   "popDay": 11,
+   "popNight": 89,
+   "qpfIn": 0.8341999999999999,
+   "text": "Rain"
+  },
+  "2026-12-07": {
+   "hi": 69.1,
+   "lo": 33.7,
+   "popDay": 20,
+   "popNight": 0,
+   "qpfIn": 0.0047,
+   "text": "Mostly cloudy"
+  },
+  "2026-12-08": {
+   "hi": 52.7,
+   "lo": 32.9,
+   "popDay": 5,
+   "popNight": 5,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2026-12-09": {
+   "hi": 50.7,
+   "lo": 33.3,
+   "popDay": 10,
+   "popNight": 50,
+   "qpfIn": 0.1846,
+   "text": "Light rain"
+  },
+  "2026-12-10": {
+   "hi": 50.6,
+   "lo": 38.6,
+   "popDay": 15,
+   "popNight": 15,
+   "qpfIn": 0.0055,
+   "text": "Partly sunny"
+  },
+  "2026-12-11": {
+   "hi": 51.3,
+   "lo": 29.5,
+   "popDay": 10,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Mostly cloudy"
+  },
+  "2026-12-12": {
+   "hi": 54.3,
+   "lo": 29.1,
+   "popDay": 0,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Sunny"
+  }
+ },
+ "issued": "2026-12-06T20:27:14+00:00",
+ "issuedLocalDate": "2026-12-06",
+ "lat": 37.513,
+ "lon": -77.566,
+ "nws": {
+  "2026-12-06": {
+   "hi": 66,
+   "lo": 61,
+   "popDay": 8,
+   "popNight": 96,
+   "text": "Cloudy"
+  },
+  "2026-12-07": {
+   "hi": 69,
+   "lo": 29,
+   "popDay": 67,
+   "popNight": 2,
+   "text": "Rain Showers Likely then Mostly Sunny"
+  },
+  "2026-12-08": {
+   "hi": 53,
+   "lo": 31,
+   "popDay": 0,
+   "popNight": 0,
+   "text": "Sunny"
+  },
+  "2026-12-09": {
+   "hi": 55,
+   "lo": 37,
+   "popDay": 2,
+   "popNight": 50,
+   "text": "Mostly Sunny"
+  },
+  "2026-12-10": {
+   "hi": 54,
+   "lo": 36,
+   "popDay": 50,
+   "popNight": 32,
+   "text": "Chance Rain Showers"
+  },
+  "2026-12-11": {
+   "hi": 54,
+   "lo": 31,
+   "popDay": 32,
+   "popNight": 5,
+   "text": "Chance Rain Showers then Sunny"
+  },
+  "2026-12-12": {
+   "hi": 58,
+   "lo": 36,
+   "popDay": 0,
+   "popNight": 0,
+   "text": "Sunny"
+  }
+ },
+ "nwsMeta": {
+  "grid": "AKQ/41,75",
+  "updated": "2026-12-06T18:44:03+00:00"
+ }
+}
