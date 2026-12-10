@@ -1,0 +1,126 @@
+{
+ "google": {
+  "2026-12-09": {
+   "hi": 49.1,
+   "lo": 33.9,
+   "popDay": 10,
+   "popNight": 20,
+   "qpfIn": 0.002,
+   "text": "Cloudy"
+  },
+  "2026-12-10": {
+   "hi": 54.4,
+   "lo": 39.8,
+   "popDay": 10,
+   "popNight": 60,
+   "qpfIn": 0.1205,
+   "text": "Light rain"
+  },
+  "2026-12-11": {
+   "hi": 52.6,
+   "lo": 29.6,
+   "popDay": 15,
+   "popNight": 0,
+   "qpfIn": 0.0028,
+   "text": "Sunny"
+  },
+  "2026-12-12": {
+   "hi": 51.5,
+   "lo": 29,
+   "popDay": 0,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2026-12-13": {
+   "hi": 57.4,
+   "lo": 35.4,
+   "popDay": 35,
+   "popNight": 75,
+   "qpfIn": 0.8358,
+   "text": "Light rain"
+  },
+  "2026-12-14": {
+   "hi": 62.7,
+   "lo": 46.1,
+   "popDay": 75,
+   "popNight": 15,
+   "qpfIn": 1.1180999999999999,
+   "text": "Heavy rain"
+  },
+  "2026-12-15": {
+   "hi": 49.5,
+   "lo": 31.4,
+   "popDay": 15,
+   "popNight": 15,
+   "qpfIn": 0.0095,
+   "text": "Mostly cloudy"
+  }
+ },
+ "issued": "2026-12-10T02:57:13+00:00",
+ "issuedLocalDate": "2026-12-09",
+ "lat": 37.513,
+ "lon": -77.566,
+ "nws": {
+  "2026-12-09": {
+   "hi": null,
+   "lo": 40,
+   "popDay": null,
+   "popNight": 27,
+   "text": null
+  },
+  "2026-12-10": {
+   "hi": 57,
+   "lo": 36,
+   "popDay": 15,
+   "popNight": 57,
+   "text": "Slight Chance Rain Showers then Mostly Sunny"
+  },
+  "2026-12-11": {
+   "hi": 55,
+   "lo": 25,
+   "popDay": 10,
+   "popNight": 1,
+   "text": "Mostly Sunny"
+  },
+  "2026-12-12": {
+   "hi": 54,
+   "lo": 31,
+   "popDay": 0,
+   "popNight": 0,
+   "text": "Sunny"
+  },
+  "2026-12-13": {
+   "hi": 60,
+   "lo": 47,
+   "popDay": 1,
+   "popNight": 69,
+   "text": "Mostly Sunny"
+  },
+  "2026-12-14": {
+   "hi": 65,
+   "lo": 46,
+   "popDay": 95,
+   "popNight": 89,
+   "text": "Rain Showers"
+  },
+  "2026-12-15": {
+   "hi": 59,
+   "lo": 35,
+   "popDay": 31,
+   "popNight": 32,
+   "text": "Chance Rain Showers"
+  },
+  "2026-12-16": {
+   "hi": 53,
+   "lo": null,
+   "popDay": 25,
+   "popNight": null,
+   "text": "Chance Rain Showers then Mostly Sunny"
+  }
+ },
+ "nwsMeta": {
+  "grid": "AKQ/41,75",
+  "updated": "2026-12-10T01:03:18+00:00"
+ }
+}
