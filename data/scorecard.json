@@ -7,7 +7,7 @@
   "unit": "F"
  },
  "forecastDays": 59,
- "observedDays": 59,
+ "observedDays": 60,
  "recent": [
   {
    "date": "2026-11-24",
@@ -266,13 +266,13 @@
   "google": {
    "byLead": [
     {
-     "biasHigh": -1.59,
-     "biasLow": -3.82,
-     "brier": 0.097,
+     "biasHigh": -1.61,
+     "biasLow": -3.76,
+     "brier": 0.095,
      "lead": 0,
-     "maeHigh": 2.04,
-     "maeLow": 4.13,
-     "n": 56,
+     "maeHigh": 2.05,
+     "maeLow": 4.07,
+     "n": 57,
      "rainHit": 0.86
     },
     {
@@ -287,52 +287,52 @@
     },
     {
      "biasHigh": -2.5,
-     "biasLow": -4.05,
-     "brier": 0.09,
+     "biasLow": -3.97,
+     "brier": 0.089,
      "lead": 2,
-     "maeHigh": 2.96,
-     "maeLow": 4.48,
-     "n": 54,
+     "maeHigh": 2.95,
+     "maeLow": 4.41,
+     "n": 55,
      "rainHit": 0.87
     },
     {
      "biasHigh": -2.68,
-     "biasLow": -3.87,
-     "brier": 0.088,
+     "biasLow": -3.8,
+     "brier": 0.087,
      "lead": 3,
-     "maeHigh": 2.94,
-     "maeLow": 4.7,
-     "n": 53,
+     "maeHigh": 2.93,
+     "maeLow": 4.62,
+     "n": 54,
      "rainHit": 0.89
     },
     {
-     "biasHigh": -2.99,
-     "biasLow": -4.46,
-     "brier": 0.056,
+     "biasHigh": -2.98,
+     "biasLow": -4.38,
+     "brier": 0.058,
      "lead": 4,
-     "maeHigh": 3.64,
-     "maeLow": 5.57,
-     "n": 52,
+     "maeHigh": 3.62,
+     "maeLow": 5.47,
+     "n": 53,
      "rainHit": 0.92
     },
     {
      "biasHigh": -3.63,
-     "biasLow": -3.94,
-     "brier": 0.069,
+     "biasLow": -3.86,
+     "brier": 0.068,
      "lead": 5,
-     "maeHigh": 4.31,
-     "maeLow": 5.13,
-     "n": 51,
+     "maeHigh": 4.3,
+     "maeLow": 5.04,
+     "n": 52,
      "rainHit": 0.9
     },
     {
-     "biasHigh": -3.92,
-     "biasLow": -3.92,
-     "brier": 0.073,
+     "biasHigh": -3.9,
+     "biasLow": -3.78,
+     "brier": 0.072,
      "lead": 6,
-     "maeHigh": 4.31,
-     "maeLow": 5.39,
-     "n": 49,
+     "maeHigh": 4.29,
+     "maeLow": 5.34,
+     "n": 50,
      "rainHit": 0.92
     }
    ]
@@ -341,13 +341,13 @@
    "byLead": [
     {
      "biasHigh": -1.16,
-     "biasLow": -1.88,
-     "brier": 0.105,
+     "biasLow": -1.86,
+     "brier": 0.103,
      "lead": 0,
-     "maeHigh": 2.15,
-     "maeLow": 2.25,
-     "n": 51,
-     "rainHit": 0.86
+     "maeHigh": 2.12,
+     "maeLow": 2.23,
+     "n": 52,
+     "rainHit": 0.87
     },
     {
      "biasHigh": -1.42,
@@ -360,57 +360,57 @@
      "rainHit": 0.84
     },
     {
-     "biasHigh": -1.35,
-     "biasLow": -1.55,
-     "brier": 0.149,
+     "biasHigh": -1.33,
+     "biasLow": -1.6,
+     "brier": 0.147,
      "lead": 2,
-     "maeHigh": 2.79,
-     "maeLow": 2.17,
-     "n": 54,
-     "rainHit": 0.83
+     "maeHigh": 2.74,
+     "maeLow": 2.2,
+     "n": 55,
+     "rainHit": 0.84
     },
     {
      "biasHigh": -1.66,
      "biasLow": -1.1,
-     "brier": 0.121,
+     "brier": 0.123,
      "lead": 3,
-     "maeHigh": 2.98,
-     "maeLow": 2.84,
-     "n": 53,
-     "rainHit": 0.85
+     "maeHigh": 2.96,
+     "maeLow": 2.81,
+     "n": 54,
+     "rainHit": 0.83
     },
     {
-     "biasHigh": -1.95,
-     "biasLow": -0.89,
-     "brier": 0.146,
+     "biasHigh": -1.94,
+     "biasLow": -0.88,
+     "brier": 0.148,
      "lead": 4,
-     "maeHigh": 3.42,
-     "maeLow": 3.5,
-     "n": 52,
+     "maeHigh": 3.38,
+     "maeLow": 3.44,
+     "n": 53,
      "rainHit": 0.79
     },
     {
-     "biasHigh": -2.3,
-     "biasLow": -0.53,
+     "biasHigh": -2.27,
+     "biasLow": -0.49,
      "brier": 0.111,
      "lead": 5,
-     "maeHigh": 3.84,
-     "maeLow": 4.14,
-     "n": 51,
-     "rainHit": 0.8
+     "maeHigh": 3.79,
+     "maeLow": 4.1,
+     "n": 52,
+     "rainHit": 0.81
     },
     {
-     "biasHigh": -2.31,
-     "biasLow": -1.15,
-     "brier": 0.119,
+     "biasHigh": -2.27,
+     "biasLow": -1.05,
+     "brier": 0.117,
      "lead": 6,
-     "maeHigh": 3.89,
-     "maeLow": 5.11,
-     "n": 50,
+     "maeHigh": 3.82,
+     "maeLow": 5.09,
+     "n": 51,
      "rainHit": 0.82
     }
    ]
   }
  },
- "updated": "2026-12-12T05:50:31+00:00"
+ "updated": "2026-12-13T04:20:48+00:00"
 }
