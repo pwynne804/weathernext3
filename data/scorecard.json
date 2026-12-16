@@ -7,7 +7,7 @@
   "unit": "F"
  },
  "forecastDays": 62,
- "observedDays": 63,
+ "observedDays": 64,
  "recent": [
   {
    "date": "2026-11-28",
@@ -267,13 +267,13 @@
    "byLead": [
     {
      "biasHigh": -1.6,
-     "biasLow": -3.97,
-     "brier": 0.106,
+     "biasLow": -3.9,
+     "brier": 0.11,
      "lead": 0,
-     "maeHigh": 2.03,
-     "maeLow": 4.26,
-     "n": 59,
-     "rainHit": 0.85
+     "maeHigh": 2.02,
+     "maeLow": 4.19,
+     "n": 60,
+     "rainHit": 0.83
     },
     {
      "biasHigh": -2.55,
@@ -286,34 +286,34 @@
      "rainHit": 0.84
     },
     {
-     "biasHigh": -2.45,
-     "biasLow": -4.22,
-     "brier": 0.101,
+     "biasHigh": -2.44,
+     "biasLow": -4.16,
+     "brier": 0.104,
      "lead": 2,
-     "maeHigh": 2.88,
-     "maeLow": 4.64,
-     "n": 57,
-     "rainHit": 0.86
+     "maeHigh": 2.87,
+     "maeLow": 4.58,
+     "n": 58,
+     "rainHit": 0.84
     },
     {
-     "biasHigh": -2.66,
-     "biasLow": -3.91,
-     "brier": 0.085,
+     "biasHigh": -2.68,
+     "biasLow": -3.82,
+     "brier": 0.096,
      "lead": 3,
-     "maeHigh": 2.91,
-     "maeLow": 4.69,
+     "maeHigh": 2.92,
+     "maeLow": 4.62,
+     "n": 57,
+     "rainHit": 0.88
+    },
+    {
+     "biasHigh": -2.99,
+     "biasLow": -4.56,
+     "brier": 0.077,
+     "lead": 4,
+     "maeHigh": 3.61,
+     "maeLow": 5.59,
      "n": 56,
      "rainHit": 0.89
-    },
-    {
-     "biasHigh": -2.93,
-     "biasLow": -4.58,
-     "brier": 0.064,
-     "lead": 4,
-     "maeHigh": 3.57,
-     "maeLow": 5.63,
-     "n": 55,
-     "rainHit": 0.91
     },
     {
      "biasHigh": -3.52,
@@ -326,27 +326,27 @@
      "rainHit": 0.89
     },
     {
-     "biasHigh": -3.82,
-     "biasLow": -4.25,
-     "brier": 0.074,
+     "biasHigh": -4.08,
+     "biasLow": -4.32,
+     "brier": 0.086,
      "lead": 6,
-     "maeHigh": 4.18,
-     "maeLow": 5.72,
-     "n": 53,
-     "rainHit": 0.92
+     "maeHigh": 4.43,
+     "maeLow": 5.76,
+     "n": 54,
+     "rainHit": 0.91
     }
    ]
   },
   "nws": {
    "byLead": [
     {
-     "biasHigh": -1.16,
-     "biasLow": -1.83,
-     "brier": 0.103,
+     "biasHigh": -1.13,
+     "biasLow": -1.84,
+     "brier": 0.101,
      "lead": 0,
-     "maeHigh": 2.12,
-     "maeLow": 2.18,
-     "n": 52,
+     "maeHigh": 2.1,
+     "maeLow": 2.19,
+     "n": 53,
      "rainHit": 0.87
     },
     {
@@ -360,34 +360,34 @@
      "rainHit": 0.83
     },
     {
-     "biasHigh": -1.23,
+     "biasHigh": -1.19,
      "biasLow": -1.68,
      "brier": 0.159,
      "lead": 2,
-     "maeHigh": 2.69,
-     "maeLow": 2.26,
-     "n": 57,
-     "rainHit": 0.82
+     "maeHigh": 2.66,
+     "maeLow": 2.25,
+     "n": 58,
+     "rainHit": 0.83
     },
     {
-     "biasHigh": -1.58,
+     "biasHigh": -1.56,
      "biasLow": -1.38,
-     "brier": 0.119,
+     "brier": 0.118,
      "lead": 3,
-     "maeHigh": 2.93,
-     "maeLow": 3.02,
-     "n": 56,
+     "maeHigh": 2.89,
+     "maeLow": 3.0,
+     "n": 57,
      "rainHit": 0.84
     },
     {
-     "biasHigh": -1.83,
-     "biasLow": -0.95,
-     "brier": 0.16,
+     "biasHigh": -1.95,
+     "biasLow": -1.09,
+     "brier": 0.164,
      "lead": 4,
-     "maeHigh": 3.34,
-     "maeLow": 3.42,
-     "n": 55,
-     "rainHit": 0.78
+     "maeHigh": 3.43,
+     "maeLow": 3.51,
+     "n": 56,
+     "rainHit": 0.77
     },
     {
      "biasHigh": -2.05,
@@ -400,17 +400,17 @@
      "rainHit": 0.8
     },
     {
-     "biasHigh": -1.94,
-     "biasLow": -1.38,
-     "brier": 0.126,
+     "biasHigh": -2.06,
+     "biasLow": -1.45,
+     "brier": 0.132,
      "lead": 6,
-     "maeHigh": 3.8,
-     "maeLow": 5.26,
-     "n": 54,
-     "rainHit": 0.81
+     "maeHigh": 3.88,
+     "maeLow": 5.25,
+     "n": 55,
+     "rainHit": 0.8
     }
    ]
   }
  },
- "updated": "2026-12-16T05:55:04+00:00"
+ "updated": "2026-12-16T21:00:51+00:00"
 }
