@@ -1,0 +1,119 @@
+{
+ "google": {
+  "2026-12-22": {
+   "hi": 59.3,
+   "lo": 35.5,
+   "popDay": 5,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2026-12-23": {
+   "hi": 65.8,
+   "lo": 45.8,
+   "popDay": 75,
+   "popNight": 75,
+   "qpfIn": 1.7496,
+   "text": "Rain"
+  },
+  "2026-12-24": {
+   "hi": 66.2,
+   "lo": 35.5,
+   "popDay": 75,
+   "popNight": 75,
+   "qpfIn": 2.0661,
+   "text": "Rain"
+  },
+  "2026-12-25": {
+   "hi": 41.5,
+   "lo": 28.8,
+   "popDay": 0,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2026-12-26": {
+   "hi": 52.7,
+   "lo": 28.6,
+   "popDay": 10,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Mostly cloudy"
+  },
+  "2026-12-27": {
+   "hi": 49.9,
+   "lo": 31.1,
+   "popDay": 20,
+   "popNight": 10,
+   "qpfIn": 0.0055,
+   "text": "Mostly cloudy"
+  },
+  "2026-12-28": {
+   "hi": 49.8,
+   "lo": 28,
+   "popDay": 0,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Sunny"
+  }
+ },
+ "issued": "2026-12-22T19:16:15+00:00",
+ "issuedLocalDate": "2026-12-22",
+ "lat": 37.513,
+ "lon": -77.566,
+ "nws": {
+  "2026-12-22": {
+   "hi": 59,
+   "lo": 42,
+   "popDay": 0,
+   "popNight": 3,
+   "text": "Sunny"
+  },
+  "2026-12-23": {
+   "hi": 68,
+   "lo": 62,
+   "popDay": 67,
+   "popNight": 100,
+   "text": "Rain Showers Likely"
+  },
+  "2026-12-24": {
+   "hi": 69,
+   "lo": 34,
+   "popDay": 99,
+   "popNight": 94,
+   "text": "Showers And Thunderstorms"
+  },
+  "2026-12-25": {
+   "hi": 42,
+   "lo": 28,
+   "popDay": 26,
+   "popNight": 0,
+   "text": "Chance Light Rain then Mostly Sunny"
+  },
+  "2026-12-26": {
+   "hi": 52,
+   "lo": 34,
+   "popDay": 0,
+   "popNight": 4,
+   "text": "Mostly Sunny"
+  },
+  "2026-12-27": {
+   "hi": 52,
+   "lo": 34,
+   "popDay": 35,
+   "popNight": 35,
+   "text": "Partly Sunny then Chance Rain Showers"
+  },
+  "2026-12-28": {
+   "hi": 50,
+   "lo": 31,
+   "popDay": 21,
+   "popNight": 18,
+   "text": "Slight Chance Rain Showers then Mostly Sunny"
+  }
+ },
+ "nwsMeta": {
+  "grid": "AKQ/41,75",
+  "updated": "2026-12-22T17:06:29+00:00"
+ }
+}
