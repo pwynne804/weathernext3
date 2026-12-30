@@ -1,0 +1,126 @@
+{
+ "google": {
+  "2026-12-30": {
+   "hi": 48.4,
+   "lo": 28.9,
+   "popDay": 5,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2026-12-31": {
+   "hi": 47.2,
+   "lo": 26.5,
+   "popDay": 5,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2027-01-01": {
+   "hi": 50.7,
+   "lo": 26.3,
+   "popDay": 10,
+   "popNight": 15,
+   "qpfIn": 0.002,
+   "text": "Partly sunny"
+  },
+  "2027-01-02": {
+   "hi": 48.1,
+   "lo": 29.9,
+   "popDay": 20,
+   "popNight": 0,
+   "qpfIn": 0.0071,
+   "text": "Partly sunny"
+  },
+  "2027-01-03": {
+   "hi": 43.4,
+   "lo": 25.3,
+   "popDay": 0,
+   "popNight": 0,
+   "qpfIn": 0,
+   "text": "Sunny"
+  },
+  "2027-01-04": {
+   "hi": 47.2,
+   "lo": 25.1,
+   "popDay": 5,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Partly sunny"
+  },
+  "2027-01-05": {
+   "hi": 49.4,
+   "lo": 29,
+   "popDay": 10,
+   "popNight": 10,
+   "qpfIn": 0,
+   "text": "Mostly cloudy"
+  }
+ },
+ "issued": "2026-12-30T23:38:58+00:00",
+ "issuedLocalDate": "2026-12-30",
+ "lat": 37.513,
+ "lon": -77.566,
+ "nws": {
+  "2026-12-30": {
+   "hi": null,
+   "lo": 26,
+   "popDay": null,
+   "popNight": 0,
+   "text": null
+  },
+  "2026-12-31": {
+   "hi": 49,
+   "lo": 25,
+   "popDay": 0,
+   "popNight": 0,
+   "text": "Sunny"
+  },
+  "2027-01-01": {
+   "hi": 53,
+   "lo": 36,
+   "popDay": 0,
+   "popNight": 27,
+   "text": "Sunny"
+  },
+  "2027-01-02": {
+   "hi": 52,
+   "lo": 30,
+   "popDay": 27,
+   "popNight": 4,
+   "text": "Chance Rain Showers"
+  },
+  "2027-01-03": {
+   "hi": 45,
+   "lo": 26,
+   "popDay": 0,
+   "popNight": 2,
+   "text": "Sunny"
+  },
+  "2027-01-04": {
+   "hi": 46,
+   "lo": 32,
+   "popDay": 11,
+   "popNight": 28,
+   "text": "Mostly Sunny"
+  },
+  "2027-01-05": {
+   "hi": 49,
+   "lo": 38,
+   "popDay": 28,
+   "popNight": 41,
+   "text": "Chance Rain Showers"
+  },
+  "2027-01-06": {
+   "hi": 53,
+   "lo": null,
+   "popDay": 49,
+   "popNight": null,
+   "text": "Chance Rain Showers"
+  }
+ },
+ "nwsMeta": {
+  "grid": "AKQ/41,75",
+  "updated": "2026-12-30T23:31:31+00:00"
+ }
+}
